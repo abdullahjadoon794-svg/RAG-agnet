@@ -1,0 +1,25 @@
+# --- Environment files ---
+.env
+
+# --- Notebooks you don't want tracked ---
+app_ 2.ipynb
+app_.ipynb
+main.ipynb
+test3 copy.ipynb
+test3.ipynb
+
+# --- Folders to exclude ---
+output_docs/
+data_docs/
+
+# --- Common Python stuff (recommended extras) ---
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.swp
+
+# --- IDE/editor junk ---
+.vscode/
+.idea/
+.DS_Store
